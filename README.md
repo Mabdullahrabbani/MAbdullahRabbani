@@ -9,7 +9,12 @@
 
 ### 🎓 About Me
 
-I'm a Computer Science student at **FAST NUCES**. I've explored the **Machine Learning** side of tech, sharpened my problem-solving on **LeetCode**, and dabbled in **game development**. Problem solving is my passion — I like breaking things down and figuring out how they work.
+- 💻 Computer Science student at **FAST NUCES**
+- 🧠 Explored the **Machine Learning** side of tech
+- 🧩 Sharpened my problem-solving on **LeetCode**
+- 🎮 Dabbled in **game development**
+- ❤️ My love is **recursion**
+- 🔍 Problem solving is my passion — I like breaking things down and figuring out how they work
 
 ---
 
