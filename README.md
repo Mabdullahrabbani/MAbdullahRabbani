@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./background.png" alt="Banner" width="100%"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Muhammad Abdullah Rabbani</h1>
 <h3 align="center">Passionate Computer Science Student</h3>
 
